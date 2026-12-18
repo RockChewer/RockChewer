@@ -27,6 +27,13 @@ Wiki editor and Obsidian themer
 <p><b><a href="https://github.com/RockChewer/classic-web-obsidian">Classic-Web</a></b><br>An oldschool web inspired theme.</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/RockChewer/aero-landscape-obsidian"><img src="https://raw.githubusercontent.com/RockChewer/aero-landscape-obsidian/HEAD/screenshot-split.png" alt="Aero Landscape in dark and light mode"></a>
+<p><b><a href="https://github.com/RockChewer/aero-landscape-obsidian">Aero Landscape</a></b><br>A glossy glass theme: blue sky above, green land below.</p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ### Game wikis I help write
